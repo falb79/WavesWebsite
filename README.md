@@ -1,16 +1,19 @@
-![alt text](Media/waves-cruise.png)
-## Project Description
+# Waves
 
-This project is a web application for "Waves Cruise"
-aimed at providing an engaging and user-friendly platform for customers to explore and book cruise services. 
+A university project: a website for exploring Red Sea cruise packages and booking them online.
 
-## Tools:
-- HTML
-- CSS
-- JavaScript
-- Node.js
-- Mysql
+![Waves](Media/waves-cruise.png)
 
-## Project Team:
+## Features
 
-Fatima Lajam ,Lujain Bajunaid, Manal Almalki, Layan Aljohani 
+- Cruise packages load from a MySQL database with price, duration and date.
+- The booking form calculates the total and saves the reservation.
+- The contact form stores messages in the database.
+
+## Built with
+
+HTML, CSS, JavaScript, Node.js, Express, MySQL
+
+## Team
+
+Fatima Lajam, Lujain Bajunaid, Manal Almalki, Layan Aljohani
